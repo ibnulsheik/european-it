@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation war</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- nav -->
+
+
+      <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand lwa-brand" href="index.html">
+                <span class="lwa-brand-red">Liberation War</span>
+                <span class="lwa-brand-green">Archive</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="document.html">Document</a></li>
+                    <li class="nav-item"><a class="nav-link" href="interview.html">Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+     <!-- slider -->
+     <section class="slider">
+        <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+                <header class="hero-section text-center text-white py-5">
+            <div class="container py-5">
+                <h1 class="fw-bold">Preserving the Legacy of 1971</h1>
+                <p class="lead col-lg-8 mx-auto">An open digital archive dedicated to the history and memories of the
+                    Liberation War of Bangladesh. Explore documents, witness testimonies, and see the moments that
+                    defined a nation.</p>
+                <a href="#featured" class="btn btn-outline-light btn-lg mt-3">Explore the Archive</a>
+            </div>
+        </header>
+            
+    </div>
+    <div class="carousel-item bg-black" data-bs-interval="2000">
+      <img src="data:image/jpeg;base64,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" class="d-block w-50 mx-auto" alt="...">
+    </div>
+    <div class="carousel-item  bg-black">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiQzpr7E8Y0Vi-B1iVVxmJCjcILTvz5GJ8Pw&s" class="d-block w-50 mx-auto" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+        </div>
+     </section>
+
+
+     <!-- hompage document -->
+      <section class="container my-5 py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="">History of Bangladesh</h2>
+                    <p class="lead">The Liberation War  is a non-profit initiative aimed at preserving the
+                        history of the 1971 Bangladesh Liberation War for future generations. Our mission is to create a
+                        comprehensive and accessible online resource that honors the sacrifices made and ensures these
+                        stories are never forgotten.</p>
+                    <p>We collect, catalog, and display historical documents, personal interviews, and rare photographs
+                        related to the war. This archive serves as an educational tool for researchers, students, and
+                        anyone interested in understanding the birth of Bangladesh.</p>
+                        <style>
+  .btn-custom-green {
+    background-color: #28a745;
+    color: white;
+    border: none;
+  }
+
+  .btn-custom-green:hover {
+    background-color: #1e7e34;
+    color: white;
+  }
+</style>
+    <a href="document.html"><button class="btn btn-custom-green">See more</button></a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://img.pikbest.com/png-images/20250104/1971-bangladesh-liberation-army-with-flag-vector-illustration-_11318384.png!bw700"
+                        class="img-fluid rounded shadow-sm">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- feature -->
+
+
+        <section id="featured" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5 ">Featured Collections</h2>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://museum.cu.ac.bd/wp-content/uploads/2024/12/posters_of_1971_3.jpg"
+                                class="card-img-top" alt="Featured Document">
+                            <div class="card-body">
+                                <h5 class="card-title">Featured Document</h5>
+                                <p class="card-text">Explore the historical declarations, treaties, and official
+                                    correspondence that shaped the events of 1971.</p>
+                                <a href="document.html" class="btn btn-outline-success">View Documents</a>
+                            </div>
+                        </div>
+                    </div>
+                   <div class="col-lg-4 col-md-6 mb-4">
+    <div class="card h-100 shadow-sm border-0 text-center">
+
+        <!-- Responsive YouTube Video -->
+        <div class="ratio ratio-16x9 px-3 pt-3">
+            <iframe 
+                src="https://www.youtube.com/embed/HtewgndJ0eA"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- Card Body -->
+        <div class="card-body">
+            <h5 class="card-title">Featured Interview</h5>
+            <p class="card-text">
+                Listen to the firsthand accounts of freedom fighters, refugees, and
+                witnesses who lived through the war.
+            </p>
+            <a href="interview.html" class="btn btn-outline-success">
+                Hear the Stories
+            </a>
+        </div>
+
+    </div>
+</div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw-4-Wtq37hzgpe2-ehZscF2yaIwbB7sSUVg&s"
+                                class="card-img-top" alt="Featured Photograph">
+                            <div class="card-body">
+                                <h5 class="card-title">Featured Photograph</h5>
+                                <p class="card-text">See defining moments, key figures, and the human impact of the war
+                                    through our curated gallery of rare photographs.</p>
+                                <a href="gallery.html" class="btn btn-outline-success">Browse Gallery</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+<!-- footer -->
+
+
+      <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row">
+
+            <!-- About -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact Us</h5>
+                <p class="small">
+                    We preserve history and share real stories through interviews,
+                    archives, and documentaries.
+                </p>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact</h5>
+                <p class="small mb-1">📍 Dhaka, Bangladesh</p>
+                <p class="small mb-1">📞 +880 1986689041</p>
+                <p class="small">✉️ ibnulsheik8@gmail.com</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Quick Links</h5>
+                <ul class="list-unstyled small">
+                    <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="interview.html" class="text-white text-decoration-none">Interviews</a></li>
+                    <li><a href="gallery.html" class="text-white text-decoration-none">Gallery</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center small">
+            © 2026 Liberation war | All Rights Reserved
+        </div>
+    </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>
